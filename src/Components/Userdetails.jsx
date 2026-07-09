@@ -60,12 +60,15 @@ const Userdetails = ({ onNext }) => {
       },
       body: JSON.stringify(payload)
     })
-      .then(_response => {
-        // Even with redirects, Apps Script redirects should succeed.
-        // If we get status 200, we show success.
+      .then(res => {
+        if (!res.ok) throw new Error(`HTTP error ${res.status}`);
+        return res.json().catch(() => ({})); // Parse JSON, fallback to empty object if not JSON
+      })
+      .then(json => {
         setSubmitStatus('success');
+        const finalPayload = { ...payload, reqId: json.reqId || 'REQ-SUCCESS' };
         setTimeout(() => {
-          onNext(payload);
+          onNext(finalPayload);
         }, 1800);
       })
       .catch(err => {
@@ -92,7 +95,7 @@ const Userdetails = ({ onNext }) => {
   const handleSimulateSuccess = () => {
     setShowSimulateModal(false);
     setSubmitStatus('success');
-    const payload = { ...personalInfo, ...requirementData };
+    const payload = { ...personalInfo, ...requirementData, reqId: 'REQ-SIM' };
     setTimeout(() => {
       onNext(payload);
     }, 1200);
