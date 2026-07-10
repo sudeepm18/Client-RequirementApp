@@ -36,7 +36,7 @@ function App() {
           <div className="relative z-10 max-w-xl w-full bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-3xl p-8 md:p-10 shadow-2xl text-center space-y-6 animate-scale-in">
             {/* Company Logo Header */}
             <div className="pb-3 border-b border-gray-100 dark:border-gray-800/80 mb-2">
-              <img src={logo} alt="GWC Logo" className="h-10 w-auto mx-auto object-contain dark:brightness-125" />
+              <img src={logo} alt="GWC Logo" className="h-14 md:h-16 w-auto mx-auto object-contain dark:brightness-125" />
             </div>
 
             {/* Animated Check Icon */}

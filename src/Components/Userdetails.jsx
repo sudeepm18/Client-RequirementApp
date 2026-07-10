@@ -114,7 +114,7 @@ const Userdetails = ({ onNext }) => {
           }`}
       >
         <div className="mb-8 flex items-center justify-between transition-colors duration-300 gap-4">
-          <img src={logo} alt="GWC Logo" className="h-8 sm:h-10 md:h-12 w-auto object-contain dark:brightness-125" />
+          <img src={logo} alt="GWC Logo" className="h-14 sm:h-18 md:h-22 w-auto object-contain dark:brightness-125" />
 
           {/* Theme Toggle Button */}
           <button
