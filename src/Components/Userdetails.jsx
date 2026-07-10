@@ -113,37 +113,26 @@ const Userdetails = ({ onNext }) => {
         className={`relative z-10 w-full px-6 py-8 md:px-12 md:py-10 transition-all duration-700 ease-out transform ${isEntering ? 'opacity-100 translate-y-0' : 'opacity-0 -translate-y-4'
           }`}
       >
-        <div className="mb-8 flex flex-col md:flex-row md:items-center justify-between transition-colors duration-300 gap-4">
-          <div className="flex flex-col sm:flex-row sm:items-center gap-4">
-            <img src={logo} alt="GWC Logo" className="h-10 md:h-12 w-auto object-contain dark:brightness-125" />
-            <div className="h-8 w-[1px] bg-gray-200 dark:bg-gray-800 hidden sm:block"></div>
-            <div>
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 dark:text-white tracking-tight transition-colors duration-300">
-                Project Requirements
-              </h2>
-              <p className="text-gray-500 dark:text-gray-400 mt-0.5 font-medium text-sm transition-colors duration-300">Please fill in the comprehensive details of your requirement</p>
-            </div>
-          </div>
+        <div className="mb-8 flex items-center justify-between transition-colors duration-300 gap-4">
+          <img src={logo} alt="GWC Logo" className="h-8 sm:h-10 md:h-12 w-auto object-contain dark:brightness-125" />
 
           {/* Theme Toggle Button */}
-          <div className="mt-4 md:mt-0 self-start md:self-auto">
-            <button
-              type="button"
-              onClick={toggleTheme}
-              className="p-2.5 rounded-full bg-white dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 border border-gray-200 dark:border-gray-700 shadow-sm transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-blue-500"
-              aria-label="Toggle Dark Mode"
-            >
-              {theme === 'dark' ? (
-                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
-                </svg>
-              ) : (
-                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
-                </svg>
-              )}
-            </button>
-          </div>
+          <button
+            type="button"
+            onClick={toggleTheme}
+            className="p-2.5 rounded-full bg-white dark:bg-gray-800 text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 border border-gray-200 dark:border-gray-700 shadow-sm transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            aria-label="Toggle Dark Mode"
+          >
+            {theme === 'dark' ? (
+              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+              </svg>
+            ) : (
+              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+              </svg>
+            )}
+          </button>
         </div>
 
         <form onSubmit={handleSubmit} className="w-full mt-2 space-y-8">
