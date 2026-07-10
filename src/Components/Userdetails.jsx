@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import Requirement from './Requirement';
+import logo from '../assets/logo (1).svg';
 
 const Userdetails = ({ onNext }) => {
   const [personalInfo, setPersonalInfo] = useState({
@@ -112,12 +113,16 @@ const Userdetails = ({ onNext }) => {
         className={`relative z-10 w-full px-6 py-8 md:px-12 md:py-10 transition-all duration-700 ease-out transform ${isEntering ? 'opacity-100 translate-y-0' : 'opacity-0 -translate-y-4'
           }`}
       >
-        <div className="mb-8 flex flex-col md:flex-row md:items-end justify-between transition-colors duration-300">
-          <div>
-            <h2 className="text-2xl md:text-3xl font-bold text-gray-900 dark:text-white tracking-tight transition-colors duration-300">
-              Project Requirements
-            </h2>
-            <p className="text-gray-500 dark:text-gray-400 mt-1 font-medium text-sm transition-colors duration-300">Please fill in the comprehensive details of your requirement</p>
+        <div className="mb-8 flex flex-col md:flex-row md:items-center justify-between transition-colors duration-300 gap-4">
+          <div className="flex flex-col sm:flex-row sm:items-center gap-4">
+            <img src={logo} alt="GWC Logo" className="h-10 md:h-12 w-auto object-contain dark:brightness-125" />
+            <div className="h-8 w-[1px] bg-gray-200 dark:bg-gray-800 hidden sm:block"></div>
+            <div>
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-900 dark:text-white tracking-tight transition-colors duration-300">
+                Project Requirements
+              </h2>
+              <p className="text-gray-500 dark:text-gray-400 mt-0.5 font-medium text-sm transition-colors duration-300">Please fill in the comprehensive details of your requirement</p>
+            </div>
           </div>
 
           {/* Theme Toggle Button */}

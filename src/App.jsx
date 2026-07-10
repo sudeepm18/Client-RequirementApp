@@ -2,6 +2,7 @@ import { useState } from 'react'
 import './App.css'
 import Userdetails from './Components/Userdetails'
 import { downloadWordDoc } from './Components/WordDocument'
+import logo from './assets/logo (1).svg'
 
 function App() {
   const [currentStep, setCurrentStep] = useState('details'); // 'details', 'main'
@@ -33,6 +34,11 @@ function App() {
           <div className="absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-blue-100 dark:from-blue-900/20 via-gray-50 dark:via-gray-950 to-gray-50 dark:to-gray-950 opacity-70 pointer-events-none fixed"></div>
 
           <div className="relative z-10 max-w-xl w-full bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-3xl p-8 md:p-10 shadow-2xl text-center space-y-6 animate-scale-in">
+            {/* Company Logo Header */}
+            <div className="pb-3 border-b border-gray-100 dark:border-gray-800/80 mb-2">
+              <img src={logo} alt="GWC Logo" className="h-10 w-auto mx-auto object-contain dark:brightness-125" />
+            </div>
+
             {/* Animated Check Icon */}
             <div className="w-24 h-24 bg-emerald-500/10 dark:bg-emerald-500/20 border border-emerald-500/30 rounded-full flex items-center justify-center mx-auto shadow-[0_0_30px_rgba(16,185,129,0.15)]">
               <svg className="w-12 h-12 text-emerald-500 dark:text-emerald-400" fill="none" stroke="currentColor" strokeWidth="3" viewBox="0 0 24 24">
